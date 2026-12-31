@@ -1,29 +1,29 @@
 {
     "Source": "https://offsets.imtheo.lol",
-    "Roblox Version": "version-52ce6b53b208434f",
+    "Roblox Version": "version-dad5a61e875c45b3",
     "Dumper Version": "2.2.5",
     "Dumped With": "RbxDumperV2",
-    "Dumped At": "19:05 27/12/2026",
+    "Dumped At": "19:47 30/12/2026",
     "Source Code": "https://git.imtheo.lol/theo/RbxDumperV2",
     "Discord": "https://offsets.imtheo.lol/discord",
     "Total Offsets": 394,
     "Offsets": {
         "TaskScheduler": {
-            "Pointer": 154786264,
+            "Pointer": 154794632,
             "JobStart": 200,
             "JobEnd": 208,
             "JobName": 24,
             "MaxFPS": 176
         },
         "VisualEngine": {
-            "Pointer": 149452920,
+            "Pointer": 149461240,
             "Dimensions": 2832,
             "ViewMatrix": 432,
             "RenderView": 3152,
             "FakeDataModel": 2800
         },
         "FakeDataModel": {
-            "Pointer": 155102512,
+            "Pointer": 155110896,
             "RealDataModel": 504
         },
         "RenderView": {
@@ -86,8 +86,8 @@
             "PrimitiveCount": 1120
         },
         "RunService": {
-            "HeartbeatTask": 37832,
-            "HeartbeatFPS": 200
+            "HeartbeatTask": 34760,
+            "HeartbeatFPS": 192
         },
         "RenderJob": {
             "RenderView": 480,
@@ -213,7 +213,7 @@
             "Team": 784,
             "TeamColor": 1004,
             "LocaleId": 1936,
-            "AccountAge": 916,
+            "AccountAge": 136,
             "MinZoomDistance": 932,
             "MaxZoomDistance": 928,
             "CameraMode": 936,
@@ -259,7 +259,7 @@
             "HumanoidState": 2216,
             "HumanoidStateID": 32,
             "FloorMaterial": 376,
-            "TargetPoint": 320
+            "TargetPoint": 3
         },
         "Seat": {
             "Occupant": 512
@@ -272,16 +272,16 @@
             "TurnSpeed": 536
         },
         "StatsItem": {
-            "Value": 152
+            "Value": 1130
         },
         "Tool": {
             "Tooltip": 1120,
             "TextureId": 856,
             "Grip": 1188,
             "Enabled": 1201,
-            "CanBeDropped": 1200,
-            "ManualActivationOnly": 476,
-            "RequiresHandle": 1203
+            "CanBeDropped": 365,
+            "ManualActivationOnly": 1202,
+            "RequiresHandle": 949
         },
         "Clothing": {
             "Template": 232,
@@ -307,7 +307,7 @@
             "Primitive": 376,
             "Transparency": 280,
             "Color3": 284,
-            "Shape": 0,
+            "Shape": 448,
             "Massless": 290,
             "CastShadow": 288,
             "Locked": 289,
@@ -319,7 +319,7 @@
             "Owner": 544,
             "Size": 452,
             "Rotation": 176,
-            "Flags": 8266,
+            "Flags": 195139,
             "Material": 598,
             "AssemblyLinearVelocity": 224,
             "AssemblyAngularVelocity": 236
@@ -365,7 +365,7 @@
             "ScreenGui_Enabled": 0,
             "Position": 680,
             "Size": 712,
-            "Visible": 1840,
+            "Visible": 1805,
             "Image": 1648,
             "Text": 2616,
             "RichText": 2000,
@@ -447,7 +447,7 @@
         },
         "DepthOfFieldEffect": {
             "FocusDistance": 164,
-            "FarIntensity": 160,
+            "FarIntensity": 97,
             "NearIntensity": 172,
             "InFocusRadius": 168,
             "Enabled": 152
